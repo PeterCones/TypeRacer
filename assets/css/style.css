@@ -1,5 +1,5 @@
 body {
-    font-family: Alegreya, 'Nunito', sans-serif;
+    font-family: 'Nunito',Alegreya, sans-serif;
 }
 
 .hero {
@@ -9,8 +9,11 @@ body {
 
 .hero h1 {
     color:white;
+    font-family: Alegreya;
 }
 
-.btn {
-   font-family: "Nunito";
-}
+
+.button-container button {
+
+    border: solid #ff8400 0.1rem;
+}   

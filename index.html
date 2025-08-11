@@ -1,32 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Bootsrap -->
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
 
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- CSS -->
 
-    <link rel="stylesheet" href="assets\css\style.css">
-
+    <link rel="stylesheet" href="assets\css\style.css" />
 
     <title>TypeRacer</title>
-</head>
-<body>
-    <div class="d-flex justify-content-center hero ">
-        <div class=" d-flex flex-column mt-4">
-            <h1 class="mb-4">TypeRacer</h1>
-            <button type="button" class="btn btn-light">Instructions</button>
-        </div>
+  </head>
+  <body>
+    <div class="d-flex justify-content-center hero">
+      <div class="d-flex flex-column mt-4">
+        <h1 class="mb-4">TypeRacer</h1>
+        <button type="button" class="btn btn-light">Instructions</button>
+      </div>
     </div>
-</body>
+    <div class="container-fluid p-3 p-md-5 d-md-flex">
+      <div class="col-sm-8">
+        <div class="input-group mb-3">
+          <label class="input-group-text" for="inputGroupSelect01"
+            >Select Difficulty</label
+          >
+          <select class="form-select" id="inputGroupSelect01">
+            <option selected>Easy</option>
+            <option value="1">Medium</option>
+            <option value="2">hard</option>
+          </select>
+        </div>
+        <p class="mb-3">
+          Test your typing speed by typing the text shown below:
+        </p>
+        <div class="random-message">
+          <input
+            class="form-control bg-transparent rounded-0 mb-3 p-3"
+            type="text"
+            value="Insert text here"
+            aria-label="Disabled input example"
+            disabled
+            readonly
+          />
+        </div>
+        <div class="mb-3">
+          <textarea
+            class="form-control"
+            id="exampleFormControlTextarea1"
+            rows="5"
+            placeholder="Click the start button to begin the test."
+          ></textarea>
+        </div>
+        <div class="button-container d-flex justify-content-center g-5 flex-nowrap">
+          <button type="button" class="btn mx-1">Start</button>
+          <button type="button" class="btn mx-1" >Stop</button>
+          <button type="button" class="btn mx-1">Retry</button>
+        </div>
+      </div>
+      <div class="col-sm-4">
+        <div class="container">
+        <table class="table table-borderless  d-flex flex-column align-items-center">
+            <thead>
+                <tr>
+                <th scope="col">Results</th>
+                </tr>
+            </thead>
+            <tbody class="d-flex flex-column align-items-center">
+                <tr>
+                <th scope="row">Level: </th>
+                <td>Insert level here</td>
+                </tr>
+                <tr>
+                <th scope="row">Time: </th>
+                <td>Insert time here</td>
+                </tr>
+                <tr>
+                <th scope="row">WPM: </th>
+                <td>Insert WPM here</td>
+                </tr>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
