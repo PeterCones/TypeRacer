@@ -1,0 +1,16 @@
+body {
+    font-family: Alegreya, 'Nunito', sans-serif;
+}
+
+.hero {
+    height: 22vh;
+    background-color: #ff8400;
+}
+
+.hero h1 {
+    color:white;
+}
+
+.btn {
+   font-family: "Nunito";
+}
