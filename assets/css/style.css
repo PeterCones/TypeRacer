@@ -16,4 +16,17 @@ body {
 .button-container button {
 
     border: solid #ff8400 0.1rem;
-}   
+}  
+
+#progress {
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.5);
+    width: 15rem;
+    border-radius: 0.5rem;
+    min-height: 12rem;
+
+}
+
+#result-header {
+    font-size: 2rem;
+}
+

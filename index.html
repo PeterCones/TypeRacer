@@ -36,13 +36,13 @@
     <div class="d-flex justify-content-center hero">
       <div class="d-flex flex-column mt-4">
         <h1 class="mb-4">TypeRacer</h1>
-        <button type="button" class="btn btn-light">Instructions</button>
+        <button type="button" class="btn btn-light fw-bold">Instructions</button>
       </div>
     </div>
     <div class="container-fluid p-3 p-md-5 d-md-flex">
-      <div class="col-sm-8">
+      <div class="col-sm-8 px-5">
         <div class="input-group mb-3">
-          <label class="input-group-text" for="inputGroupSelect01"
+          <label class="input-group-text fw-bold" for="inputGroupSelect01"
             >Select Difficulty</label
           >
           <select class="form-select" id="inputGroupSelect01">
@@ -51,12 +51,12 @@
             <option value="2">hard</option>
           </select>
         </div>
-        <p class="mb-3">
+        <p class="mb-3 fw-bold">
           Test your typing speed by typing the text shown below:
         </p>
         <div class="random-message">
           <input
-            class="form-control bg-transparent rounded-0 mb-3 p-3"
+            class="form-control bg-transparent rounded-0 mb-3 p-3 fw-bold"
             type="text"
             value="Insert text here"
             aria-label="Disabled input example"
@@ -73,17 +73,17 @@
           ></textarea>
         </div>
         <div class="button-container d-flex justify-content-center g-5 flex-nowrap">
-          <button type="button" class="btn mx-1">Start</button>
-          <button type="button" class="btn mx-1" >Stop</button>
-          <button type="button" class="btn mx-1">Retry</button>
+          <button type="button" class="btn mx-1 fw-bold">Start</button>
+          <button type="button" class="btn mx-1 fw-bold" >Stop</button>
+          <button type="button" class="btn mx-1 fw-bold">Retry</button>
         </div>
       </div>
-      <div class="col-sm-4">
-        <div class="container">
+      <div class="col-sm-4 gap-2 p-5 p-md-0">
+        <div class="container" id="progress">
         <table class="table table-borderless  d-flex flex-column align-items-center">
             <thead>
                 <tr>
-                <th scope="col">Results</th>
+                <th scope="col" id="result-header">Results</th>
                 </tr>
             </thead>
             <tbody class="d-flex flex-column align-items-center">
